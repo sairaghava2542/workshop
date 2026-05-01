@@ -1,0 +1,54 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : fifo
+Version: T-2022.03-SP5
+Date   : Fri May  1 08:38:12 2026
+****************************************
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: rd_ptr_reg[1]
+              (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: empty_o (output port clocked by clk_i)
+  Path Group: clk_i
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  fifo               8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk_i (rise edge)                  0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rd_ptr_reg[1]/CLK (DFFX1_RVT)            0.00       0.00 r
+  rd_ptr_reg[1]/Q (DFFX1_RVT)              0.30       0.30 r
+  U586/Y (INVX4_RVT)                       0.16       0.46 f
+  U587/Y (OA22X1_RVT)                      0.18       0.64 f
+  U588/Y (OA221X1_RVT)                     0.11       0.74 f
+  U589/Y (OA221X1_RVT)                     0.11       0.86 f
+  U590/Y (OA221X1_RVT)                     0.12       0.98 f
+  U592/Y (NAND2X0_RVT)                     0.10       1.08 r
+  U579/Y (INVX0_RVT)                       0.05       1.13 f
+  empty_o (out)                            0.00       1.13 f
+  data arrival time                                   1.13
+
+  clock clk_i (rise edge)                 10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.50       9.50
+  output external delay                   -2.00       7.50
+  data required time                                  7.50
+  -----------------------------------------------------------
+  data required time                                  7.50
+  data arrival time                                  -1.13
+  -----------------------------------------------------------
+  slack (MET)                                         6.37
+
+
+1

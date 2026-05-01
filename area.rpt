@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : fifo
+Version: T-2022.03-SP5
+Date   : Fri May  1 08:38:59 2026
+****************************************
+
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /home/bvrit/synopsys_example/workshop/ref/lib/stdcell_rvt/saed32rvt_tt0p78vn40c.db)
+
+Number of ports:                           23
+Number of nets:                           477
+Number of cells:                          455
+Number of combinational cells:            307
+Number of sequential cells:               147
+Number of macros/black boxes:               0
+Number of buf/inv:                         29
+Number of references:                      20
+
+Combinational area:                779.967936
+Buf/Inv area:                       39.646464
+Noncombinational area:             971.846688
+Macro/Black Box area:                0.000000
+Net Interconnect area:             406.951397
+
+Total cell area:                  1751.814623
+Total area:                       2158.766020
+1
